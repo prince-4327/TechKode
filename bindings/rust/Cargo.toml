@@ -1,0 +1,8 @@
+[package]
+name = "techkode_engine_binding"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "techkode_engine_binding"
+path = "src/lib.rs"
